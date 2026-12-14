@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Javaid Iqbal! 👋
 
-<!--
-**Javaid-Iqbal-dev/Javaid-Iqbal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Cloud Engineer currently building my knowledge of cloud computing, Linux, networking, and modern infrastructure technologies.
 
-Here are some ideas to get you started:
+## 🎯 What I'm Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐧 Linux and Command Line Fundamentals
+- 🌐 Computer Networking and DNS
+- ☁️ Amazon Web Services (AWS)
+- 🐳 Docker and Containerization
+- ☸️ Kubernetes and Container Orchestration
+- ⚙️ DevOps and Cloud Infrastructure
+
+## ☁️ My Cloud Provider
+
+I'm focusing on **Amazon Web Services (AWS)** and exploring its cloud services, infrastructure, and deployment capabilities.
+
+## 🚀 My Goal
+
+My goal is to become a skilled Cloud Engineer by developing strong fundamentals, gaining hands-on experience, and building real-world cloud projects.
+
+I'm documenting my learning journey and progress along the way!
